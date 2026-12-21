@@ -30,7 +30,7 @@ RUN make clean && make all SERVER=1
 # Stage 2: Runtime environment with Apache + PHP
 # =============================================================================
 # 8.2.35 fixes CVE-2026-109618/109619. Pinned by digest of the multi-arch index (as of 2026-10-23).
-FROM php:8.6.0-apache-bookworm@sha256:bb897f1eb09fb4680301415a7832b001c548edc6d7e480e72636c87a69e985d8
+FROM php:8.6.0-apache-bookworm@sha256:71fd99794aa41ac45cb14a2830570f3c9dc858f347fd8ed585475ae697c4178a
 
 # Install runtime dependencies (OpenMP runtime library)
 RUN apt-get update && apt-get install -y --no-install-recommends \
